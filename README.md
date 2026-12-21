@@ -63,7 +63,7 @@ Paper ini menggunakan metode <strong>Deep Learning</strong> berbasis CNN dengan 
     <strong>Data:</strong> Dataset PlantDoc berisi 2.598 gambar daun dari 13 jenis tanaman dengan 27 kelas penyakit dan kondisi sehat.
   </li>
   <li>
-    <strong>Pra-pemrosesan:</strong> Gambar diberi label dan dilakukan *data augmentation* seperti rotasi, pembalikan, dan perubahan skala untuk memperbanyak variasi data.
+    <strong>Pra-pemrosesan:</strong> Gambar diberi label dan dilakukan data augmentation seperti rotasi, pembalikan, dan perubahan skala untuk memperbanyak variasi data.
   </li>
   <li>
     <strong>Pemodelan:</strong> CNN menggunakan VGG16 untuk klasifikasi penyakit tanaman, serta Faster R-CNN dengan InceptionResNetV2 dan MobileNet untuk mendeteksi daun.
