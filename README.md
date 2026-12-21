@@ -96,28 +96,23 @@ Kesesuaian data latih dengan kondisi nyata sangat memengaruhi kemampuan model da
 </p>
 
 <h2>8. Uji Coba di Google Colab</h2>
+<img width="832" height="270" alt="Cuplikan layar 2026-12-21 071219" src="https://github.com/user-attachments/assets/08a70351-2a83-46cd-a988-55a3411c7ca1" />
 
 <p>
-<strong>Notebook yang dicoba:</strong> (contoh) notebook klasifikasi PlantVillage dengan CNN di Google Colab.
+<strong>Notebook yang dicoba:</strong> Plant Disease Image Classification
 </p>
 
-<p><em>Di sini mahasiswa menempelkan screenshot hasil, misalnya grafik akurasi atau contoh prediksi.</em></p>
-
-<p><strong>Contoh jika error:</strong></p>
-
-<blockquote>
-  <p>Muncul <code>ModuleNotFoundError: No module named 'tensorflow_datasets'</code>. Saya menambahkan sel <code>!pip install tensorflow-datasets</code>, lalu menjalankan ulang notebook dari atas. Setelah itu notebook berjalan.</p>
-</blockquote>
+<p><em>Model CNN memiliki performa lebih baik pada dataset PlantVillage yang kondisi gambarnya terkontrol, sedangkan SVM lebih unggul pada PlantDoc yang memiliki kondisi gambar lebih beragam. Namun, performa kedua model menurun pada lingkungan nyata dan pengujian antar dataset. Hal ini menunjukkan bahwa model perlu dilatih menggunakan data yang beragam agar mampu mengenali penyakit tanaman dengan baik dalam kondisi lapangan.</em></p>
 
 <h2>9. Sumber</h2>
 
 <ol>
   <li>
-    Mohanty, S. P., Hughes, D. P., &amp; Salathé, M. (2016). Using Deep Learning for Image-Based Plant Disease Detection. <em>Frontiers in Plant Science, 7</em>, 1419.
-    <a href="https://doi.org/10.3389/fpls.2016.01419">https://doi.org/10.3389/fpls.2016.01419</a>
+    Singh, D., Jain, N., Jain, P., Kayal, P., Kumawat, S., & Batra, N. (2020). PlantDoc: A dataset for visual plant disease detection. Proceedings of the 7th ACM IKDD CoDS and 25th COMAD, 249–253.
+    <a href="https://doi.org/10.1145/3371158.3371196">https://doi.org/10.1145/3371158.3371196</a>
   </li>
   <li>
-    Repositori PlantVillage Dataset:
-    <a href="https://github.com/spMohanty/PlantVillage-Dataset">https://github.com/spMohanty/PlantVillage-Dataset</a>
+    Repositori Deteksi Penyakit Daun dari Foto Lapangan:
+    <a href="https://github.com/pratikkayal/PlantDoc-Dataset">https://github.com/pratikkayal/PlantDoc-Dataset</a>
   </li>
 </ol>
